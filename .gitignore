@@ -1,0 +1,17 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vscode/
+.vs/
+*.sln
+
+# Packaged builds (optional)
+Build/WindowsNoEditor/
+Build/LinuxNoEditor/
+Build/Android/
+Build/IOS/
+
+# OS junk
+.DS_Store
+Thumbs.db
